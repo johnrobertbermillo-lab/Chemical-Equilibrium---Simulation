@@ -1,0 +1,5 @@
+{
+  "name": "Equilibrium Lab Bench",
+  "description": "An interactive chemical equilibrium simulation teaching Le Châtelier’s principle through real-time particle dynamics, glassware visuals, and live reaction graphs.",
+  "requestFramePermissions": []
+}
